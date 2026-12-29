@@ -1,0 +1,6 @@
+{
+  "name": "QR Banking",
+  "description": "Multilingual QR-based digital banking workspace with an encrypted banking vault, USD & ZWG simulated internal ledger, and Harmzy AI assistant.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
